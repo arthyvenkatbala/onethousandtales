@@ -851,7 +851,14 @@ src="https://www.facebook.com/tr?id=2095033841062445&ev=PageView&noscript=1"/>
 
 /* TESTIMONIALS */
 .testimonials { background:var(--dark); padding:5rem 0; overflow:hidden; }
-.test-inner { display:flex; gap:2rem; animation:testScroll 35s linear infinite; width:max-content; }
+.test-inner { display:flex; gap:2rem; width:max-content; }
+/* Scrolls only when one set of reviews is wider than the screen (cards are cloned by script); otherwise the cards sit centred */
+.test-inner.is-scrolling { animation:testScroll 35s linear infinite; padding-right:2rem; }
+.test-inner.is-static { width:auto; flex-wrap:wrap; justify-content:center; padding:0 3rem; }
+.test-source { display:block; margin-top:0.45rem; font-family:var(--sans); font-size:0.55rem; letter-spacing:0.14em; text-transform:uppercase; color:rgba(242,237,227,0.4); }
+.test-google { text-align:center; margin-top:2.5rem; }
+.test-google a { font-family:var(--sans); font-size:0.68rem; letter-spacing:0.16em; text-transform:uppercase; color:var(--gold); border-bottom:1px solid rgba(197,164,106,0.4); padding-bottom:0.2rem; transition:border-color 0.3s; }
+.test-google a:hover { border-color:var(--gold); }
 .test-card { background:rgba(255,255,255,0.04); border:1px solid rgba(197,164,106,0.12); padding:2rem 2.5rem; min-width:380px; max-width:380px; flex-shrink:0; }
 .test-text { font-family:var(--serif); font-size:1.3rem; font-weight:300; font-style:italic; color:rgba(242,237,227,0.75); line-height:1.75; margin-bottom:1.2rem; }
 .test-author { font-family:var(--sans); font-size:0.62rem; letter-spacing:0.14em; text-transform:uppercase; color:var(--gold); }
@@ -1074,20 +1081,46 @@ src="https://www.facebook.com/tr?id=2095033841062445&ev=PageView&noscript=1"/>
 </section>
 
 <!-- TESTIMONIALS -->
-<section class="testimonials" aria-label="Client testimonials">
+<section class="testimonials" aria-label="Client reviews">
   <div style="overflow:hidden;">
-    <div class="test-inner" aria-hidden="true">
-      <div class="test-card"><p class="test-text">"Dilip captured moments we didn't even realise were happening. Years later, we still discover new things in our photographs."</p><span class="test-author">Priya &amp; Arjun · Chennai Wedding</span></div>
-      <div class="test-card"><p class="test-text">"He disappeared into the background and still got every single important moment. It felt like having a memory keeper, not a photographer."</p><span class="test-author">Kavitha &amp; Rajan · Destination Wedding, Goa</span></div>
-      <div class="test-card"><p class="test-text">"Our wedding film is something we watch every anniversary. It's not just footage — it tells the whole story of that day."</p><span class="test-author">Meera &amp; Siddharth · Tamil Brahmin Wedding</span></div>
-      <div class="test-card"><p class="test-text">"The photographs of my father during the ceremony — I didn't know those were even taken. That's exactly why One Thousand Tales is different."</p><span class="test-author">Nithya &amp; Karthik · Reception, Chennai</span></div>
-      <div class="test-card"><p class="test-text">"Dilip captured moments we didn't even realise were happening. Years later, we still discover new things in our photographs."</p><span class="test-author">Priya &amp; Arjun · Chennai Wedding</span></div>
-      <div class="test-card"><p class="test-text">"He disappeared into the background and still got every single important moment. It felt like having a memory keeper, not a photographer."</p><span class="test-author">Kavitha &amp; Rajan · Destination Wedding, Goa</span></div>
-      <div class="test-card"><p class="test-text">"Our wedding film is something we watch every anniversary. It's not just footage — it tells the whole story of that day."</p><span class="test-author">Meera &amp; Siddharth · Tamil Brahmin Wedding</span></div>
-      <div class="test-card"><p class="test-text">"The photographs of my father during the ceremony — I didn't know those were even taken. That's exactly why One Thousand Tales is different."</p><span class="test-author">Nithya &amp; Karthik · Reception, Chennai</span></div>
+    <div class="test-inner is-static" id="testTrack">
+      <div class="test-card"><p class="test-text">"Going through the photographs made me so emotional. Every picture brought back a beautiful moment. You have captured the emotions of everyone — the happiness, excitement, blessings, tears and those little expressions that make these moments priceless.<br>I am so glad you were part of this special occasion and that you have created such beautiful memories for me to cherish for a lifetime.Every picture tells a story as your name signifies😍😍<br>Thank you soooooo much!  ❤️"</p><span class="test-author">Veena Sundaramurthy</span><span class="test-source">Google review</span></div>
+      <div class="test-card"><p class="test-text">"From morning till now, I must have seen this photo at least 50 times… and each time it feels new, it feels special, it feels like a fresh memory being created. That’s the magic of your photography, Dileep.<br><br>Thank you so much, Dileep, for giving us a lifetime treasure through your lens. You didn’t just take a photo — you captured emotions, love, and memories that we will cherish forever. ❤️"</p><span class="test-author">Jayakumar Selvaraj</span><span class="test-source">Google review</span></div>
+      <div class="test-card"><p class="test-text">"When I wanted my sister's wedding to be photographed I was looking for someone who could capture the unique innocent - mischievous moments. Me being a wedding photographer I was very clear about hiring Dilip / One Thousand Tales for our big day. The pictures we got delivered showed how seriously Dilip and the team valued every little moment. I'd recommend OTT/DIlip to anyone who wants unfiltered real - emotions to be captured out of their big day!!"</p><span class="test-author">Hari Haran</span><span class="test-source">Google review</span></div>
     </div>
   </div>
+  <p class="test-google"><a href="https://www.google.com/search?q=One+thousand+tales&amp;stick=H4sIAAAAAAAA_-NgU1I1qDBONDUyM06zNExKSTZJSzW2MqgwTzJJTDZKTEsxTjE3N081W8Qq5J-XqlCSkV9anJiXolCSmJNaDAAmajMQPgAAAA&amp;hl=en-GB&amp;mat=CWdnK_wDVeZEElYB88OiL8Y0iwkXdPXniiO9m39ovHCxh5wxP4LQDltaM_XfpWqm-ov48vypIN9TmmheOatpOd-2ax35INAUTJsNXW8Kb7Kxx73SPcXUDl2u9Uyg6Ll3JQ&amp;authuser=0&amp;ved=2ahUKEwiGmPPhzMqYAxWLzDgGHVi6GD4Q-MgIegQIKhAf#" target="_blank" rel="noopener">Read all our reviews on Google ↗</a></p>
 </section>
+<script>
+// Reviews slider: scroll (with one cloned, aria-hidden copy) only when the reviews don't fit on screen.
+(function () {
+  var track = document.getElementById('testTrack');
+  if (!track) return;
+  var cards = Array.prototype.slice.call(track.children);
+  function layout() {
+    Array.prototype.slice.call(track.querySelectorAll('[data-clone]')).forEach(function (c) { c.remove(); });
+    track.classList.remove('is-scrolling');
+    track.classList.add('is-static');
+    var cs = getComputedStyle(track);
+    var gap = parseFloat(cs.columnGap) || 0;
+    var setWidth = cards.reduce(function (w, c) { return w + c.offsetWidth + gap; }, 0) - gap;
+    var available = track.parentElement.clientWidth - parseFloat(cs.paddingLeft) - parseFloat(cs.paddingRight);
+    if (setWidth > available) {
+      cards.forEach(function (c) {
+        var copy = c.cloneNode(true);
+        copy.setAttribute('aria-hidden', 'true');
+        copy.setAttribute('data-clone', '');
+        track.appendChild(copy);
+      });
+      track.classList.remove('is-static');
+      track.classList.add('is-scrolling');
+    }
+  }
+  var timer;
+  window.addEventListener('resize', function () { clearTimeout(timer); timer = setTimeout(layout, 200); });
+  layout();
+})();
+</script>
 
 <!-- FILM / YOUTUBE -->
 <section class="yt-section-old" id="films">
