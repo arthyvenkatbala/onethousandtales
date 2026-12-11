@@ -31,53 +31,55 @@
   "@context": "https://schema.org",
   "@graph": [
     {
-      "@type": "Organization",
-      "@id": "https://www.onethousandtales.com/#organization",
+      "@type": [
+        "LocalBusiness",
+        "ProfessionalService"
+      ],
+      "@id": "https://www.onethousandtales.com/#business",
       "name": "One Thousand Tales",
       "url": "https://www.onethousandtales.com/",
       "logo": "https://photos.smugmug.com/photos/i-KTvLBtt/0/L/i-KTvLBtt-L.png",
-      "founder": { "@id": "https://www.onethousandtales.com/#dilipkumar" },
-      "sameAs": [
-        "https://www.youtube.com/@onethousandtales"
-      ]
-    },
-    {
-      "@type": "Person",
-      "@id": "https://www.onethousandtales.com/#dilipkumar",
-      "name": "Dilip Kumar",
-      "jobTitle": "Wedding Photographer",
-      "description": "Dilip Kumar is the founder and lead photographer of One Thousand Tales, a Chennai-based wedding and family photography studio specializing in candid, documentary-style storytelling.",
-      "worksFor": { "@id": "https://www.onethousandtales.com/#organization" },
-      "url": "https://www.onethousandtales.com/",
-      "image": "https://photos.smugmug.com/photos/i-KTvLBtt/0/L/i-KTvLBtt-L.png",
-      "sameAs": [
-        "https://www.youtube.com/@onethousandtales"
-      ]
-    },
-    {
-      "@type": "LocalBusiness",
-      "@id": "https://www.onethousandtales.com/#localbusiness",
-      "name": "One Thousand Tales",
       "image": "https://photos.smugmug.com/photos/i-2dmb2XF/0/X2/i-2dmb2XF-X2.jpg",
-      "url": "https://www.onethousandtales.com/",
-      "telephone": "+919600666721",
-      "founder": { "@id": "https://www.onethousandtales.com/#dilipkumar" },
-      "parentOrganization": { "@id": "https://www.onethousandtales.com/#organization" },
+      "description": "Candid, documentary-style wedding photography in Chennai by Dilip Kumar. One Thousand Tales photographs weddings, couples and families, and travels for destination weddings within India and beyond.",
       "address": {
         "@type": "PostalAddress",
         "addressLocality": "Chennai",
         "addressRegion": "Tamil Nadu",
         "addressCountry": "IN"
       },
+      "telephone": "+919600666721",
+      "email": "hello@onethousandtales.net",
       "areaServed": [
         "Chennai",
         "Tamil Nadu",
         "India"
       ],
-      "description": "Candid and documentary wedding, couple, and family photography studio based in Chennai, led by Dilip Kumar and available for destination weddings across India.",
       "sameAs": [
         "https://www.youtube.com/@onethousandtales"
-      ]
+      ],
+      "founder": {
+        "@id": "https://www.onethousandtales.com/#dilipkumar"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://www.onethousandtales.com/#dilipkumar",
+      "name": "Dilip Kumar",
+      "jobTitle": "Wedding Photographer",
+      "worksFor": {
+        "@id": "https://www.onethousandtales.com/#business"
+      },
+      "url": "https://www.onethousandtales.com/about.html"
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://www.onethousandtales.com/#website",
+      "name": "One Thousand Tales",
+      "url": "https://www.onethousandtales.com/",
+      "publisher": {
+        "@id": "https://www.onethousandtales.com/#business"
+      },
+      "inLanguage": "en-IN"
     }
   ]
 }
@@ -995,80 +997,77 @@ src="https://www.facebook.com/tr?id=2095033841062445&ev=PageView&noscript=1"/>
     </div>
   </div>
 
+  <!-- STORY 1: Ashwin & Apoorva -->
   <article class="feat-story reveal">
-    <a href="blogs/wedding story.html" class="feat-story-cover">
-      <img src="https://photos.smugmug.com/photos/i-VKcVkVS/0/X2/i-VKcVkVS.jpg" alt="Pranay & Jyotsna" loading="lazy">
+    <a href="blogs/ashwin-apoorva-wedding-blog.html" class="feat-story-cover">
+      <img src="https://photos.smugmug.com/photos/i-5CrfgbD/0/MXsDpdshhHRMfCnQNRT5gTMHFLkkwWxtzvTBLv7rm/X2/i-5CrfgbD-X2.jpg" alt="Ashwin &amp; Apoorva wedding story" loading="lazy">
       <div class="feat-story-overlay"><span>Open Wedding Story ↗</span></div>
     </a>
     <div class="feat-story-meta">
-      <span class="story-tag">Wedding · Local Story</span>
-      <h3><a href="blogs/wedding story.html" style="text-decoration:none;color:inherit">Pranay &amp; Jyotsna</a></h3>
-      <p>Not every wedding is remembered for grand moments alone. Often, it's the quiet in-between — fleeting glances, trembling hands, shared laughter, and the warmth of people gathered close — that lingers long after the day has passed. These photographs are a reflection of those emotions: honest, imperfect, and deeply human.
-</p>
-      <a href="blogs/wedding story.html" class="story-read">Open Story →</a>
+      <span class="story-tag">Wedding Story</span>
+      <h3><a href="blogs/ashwin-apoorva-wedding-blog.html" style="text-decoration:none;color:inherit">Ashwin &amp; Apoorva</a></h3>
+      <p>Ashwin and Apoorva's wedding was a celebration full of family and full of laughter. It began at home, with cousins and grandparents gathered on the floor around fresh mehendi, carried on through quiet moments of getting ready, and came alive in the evening beneath glowing orange drapes and strings of fairy lights — before ending, as the best weddings do, on a crowded dance floor. Every frame here holds a piece of that joy — warm, unguarded, and wonderfully alive.</p>
+      <a href="blogs/ashwin-apoorva-wedding-blog.html" class="story-read">Open Story →</a>
     </div>
     <div class="feat-filmstrip-wrap">
       <div class="feat-filmstrip">
-        <img src="https://photos.smugmug.com/photos/i-VKcVkVS/0/X2/i-VKcVkVS.jpg" alt="Pranay & Jyotsna wedding — candid ceremony moment" loading="lazy">
-        <img src="https://photos.smugmug.com/photos/i-Vk6CmJP/0/X2/i-Vk6CmJP.jpg" alt="Pranay & Jyotsna wedding — candid portrait" loading="lazy">
-        <img src="https://photos.smugmug.com/photos/i-c7cXPQ4/0/X2/i-c7cXPQ4.jpg" alt="Pranay & Jyotsna wedding — documentary photography moment" loading="lazy">
-        <img src="https://photos.smugmug.com/photos/i-zq2hSMm/0/X2/i-zq2hSMm.jpg" alt="Pranay & Jyotsna wedding — candid family moment" loading="lazy">
-        <img src="https://photos.smugmug.com/photos/i-KFnj3Mx/0/X2/i-KFnj3Mx.jpg" alt="Pranay & Jyotsna wedding — candid celebration moment" loading="lazy">
-        <img src="https://photos.smugmug.com/photos/i-BSr5Smq/0/X2/i-BSr5Smq.jpg" alt="Pranay & Jyotsna wedding — candid embrace" loading="lazy">
+        <img src="https://photos.smugmug.com/photos/i-5CrfgbD/0/MXsDpdshhHRMfCnQNRT5gTMHFLkkwWxtzvTBLv7rm/X2/i-5CrfgbD-X2.jpg" alt="Ashwin &amp; Apoorva wedding — candid ceremony moment" loading="lazy">
+        <img src="https://photos.smugmug.com/photos/i-Qwg7fgD/0/KrP2LjXwMXRFtXhJWfCzPkZXh2bDvjNHHZzHsGHKs/X2/i-Qwg7fgD-X2.jpg" alt="Ashwin &amp; Apoorva wedding — candid portrait" loading="lazy">
+        <img src="https://photos.smugmug.com/photos/i-RpMnkv9/0/LCRTgBfmLn8r9CVr7hxP97qjKWf3jtJrTtW6HM4TJ/X2/i-RpMnkv9-X2.jpg" alt="Ashwin &amp; Apoorva wedding — documentary photography moment" loading="lazy">
+        <img src="https://photos.smugmug.com/photos/i-Hvb2nz2/0/KQh7jDM4VkdB8mwVPgJcdbhWWDMBdQ4ZcFR9FSC2k/X2/i-Hvb2nz2-X2.jpg" alt="Ashwin &amp; Apoorva wedding — candid family moment" loading="lazy">
+        <img src="https://photos.smugmug.com/photos/i-TDXVrqQ/0/NRJXxcb6vtQBWQWbCxK5Wx5qSCw2Z9tbbR2ZWJgbP/X2/i-TDXVrqQ-X2.jpg" alt="Ashwin &amp; Apoorva wedding — candid celebration moment" loading="lazy">
+        <img src="https://photos.smugmug.com/photos/i-rHgFJnb/0/Nb8gkPjQmhnWLjXrZSMf5QKwQk52BPt5Bd8XjfCHr/X2/i-rHgFJnb-X2.jpg" alt="Ashwin &amp; Apoorva wedding — candid embrace" loading="lazy">
       </div>
     </div>
   </article>
 
-  <!-- STORY 2: Kamya & Krishna -->
+  <!-- STORY 2: Adharsh & Sridevi -->
   <article class="feat-story feat-story-reverse reveal" style="max-width:1200px;margin:0 auto;">
-    <a href="blogs/kamya-krishna-wedding-blog.html" class="feat-story-cover">
-      <img src="https://photos.smugmug.com/photos/i-WZXqNHB/0/X2/i-WZXqNHB.jpg" alt="Kamya &amp; Krishna" loading="lazy">
+    <a href="blogs/adharsh-sridevi-wedding-blog.html" class="feat-story-cover">
+      <img src="https://photos.smugmug.com/photos/i-HMmc53Q/0/X2/i-HMmc53Q-X2.jpg" alt="Adharsh &amp; Sridevi wedding story" loading="lazy">
       <div class="feat-story-overlay"><span>Open Wedding Story ↗</span></div>
     </a>
     <div class="feat-story-meta">
-      <span class="story-tag">Wedding · Local Story</span>
-      <h3><a href="blogs/kamya-krishna-wedding-blog.html" style="text-decoration:none;color:inherit">Kamya &amp; Krishna</a></h3>
-      <p>Kamya and Krishna's wedding unfolded like a celebration that never lost its softness. Between laughter echoing through crowded rooms and quiet pauses shared away from the noise, their story carried an ease that felt deeply their own. Every frame here holds a piece of that warmth — joyful, intimate, and beautifully alive.
-</p>
-      <a href="blogs/kamya-krishna-wedding-blog.html" class="story-read">Open Story →</a>
+      <span class="story-tag">Wedding Story</span>
+      <h3><a href="blogs/adharsh-sridevi-wedding-blog.html" style="text-decoration:none;color:inherit">Adharsh &amp; Sridevi</a></h3>
+      <p>Adharsh and Sridevi's wedding was a celebration in two colours — the soft blush pinks of the evening before, and the deep reds and golds of the wedding morning. Between them were laughing relatives, jasmine-scented preparations, garlands raised high in playful competition, and a couple who never quite stopped smiling. Every frame here holds a piece of that joy — vibrant, warm, and wonderfully alive.</p>
+      <a href="blogs/adharsh-sridevi-wedding-blog.html" class="story-read">Open Story →</a>
     </div>
     <div class="feat-filmstrip-wrap">
       <div class="feat-filmstrip">
-        <img src="https://photos.smugmug.com/photos/i-JQQtMXf/0/X2/i-JQQtMXf.jpg" alt="Kamya & Krishna wedding — candid ceremony moment" loading="lazy">
-        <img src="https://photos.smugmug.com/photos/i-Dv2BWkg/0/X2/i-Dv2BWkg.jpg" alt="Kamya & Krishna wedding — candid portrait" loading="lazy">
-        <img src="https://photos.smugmug.com/photos/i-pXjpVSn/0/X2/i-pXjpVSn.jpg" alt="Kamya & Krishna wedding — documentary photography moment" loading="lazy">
-        <img src="https://photos.smugmug.com/photos/i-9WS8xpL/0/X2/i-9WS8xpL.jpg" alt="Kamya & Krishna wedding — candid family moment" loading="lazy">
-        <img src="https://photos.smugmug.com/photos/i-hH98zrg/0/X2/i-hH98zrg.jpg" alt="Kamya & Krishna wedding — candid celebration moment" loading="lazy">
-        <img src="https://photos.smugmug.com/photos/i-dG4nC33/0/X2/i-dG4nC33.jpg" alt="Kamya & Krishna wedding — candid embrace" loading="lazy">
+        <img src="https://photos.smugmug.com/photos/i-2nZ2CSp/0/X2/i-2nZ2CSp.jpg" alt="Adharsh &amp; Sridevi wedding — candid ceremony moment" loading="lazy">
+        <img src="https://photos.smugmug.com/photos/i-xLSbd5W/0/X2/i-xLSbd5W.jpg" alt="Adharsh &amp; Sridevi wedding — candid portrait" loading="lazy">
+        <img src="https://photos.smugmug.com/photos/i-cLNXDDJ/0/X2/i-cLNXDDJ.jpg" alt="Adharsh &amp; Sridevi wedding — documentary photography moment" loading="lazy">
+        <img src="https://photos.smugmug.com/photos/i-WVGJsDJ/0/X2/i-WVGJsDJ.jpg" alt="Adharsh &amp; Sridevi wedding — candid family moment" loading="lazy">
+        <img src="https://photos.smugmug.com/photos/i-VmfGcSf/0/X2/i-VmfGcSf.jpg" alt="Adharsh &amp; Sridevi wedding — candid celebration moment" loading="lazy">
+        <img src="https://photos.smugmug.com/photos/i-CwX99CK/0/X2/i-CwX99CK.jpg" alt="Adharsh &amp; Sridevi wedding — candid embrace" loading="lazy">
       </div>
     </div>
   </article>
 
-  <!-- STORY 3: Kowshik & Pallavi -->
+  <!-- STORY 3: Santhosh & Kristina -->
   <article class="feat-story reveal" style="max-width:1200px;margin:0 auto;">
-    <a href="blogs/kowshik-pallavi-wedding-blog.html" class="feat-story-cover">
-      <img src="https://photos.smugmug.com/photos/i-DTmTXC3/0/X2/i-DTmTXC3.jpg" alt="Kowshik &amp; Pallavi" loading="lazy">
+    <a href="blogs/santhosh-kristina-wedding-blog.html" class="feat-story-cover">
+      <img src="https://photos.smugmug.com/photos/i-rd74RsN/0/X2/i-rd74RsN-X2.jpg" alt="Santhosh &amp; Kristina wedding story" loading="lazy">
       <div class="feat-story-overlay"><span>Open Wedding Story ↗</span></div>
     </a>
     <div class="feat-story-meta">
-      <span class="story-tag">Wedding · Local Story</span>
-      <h3><a href="blogs/kowshik-pallavi-wedding-blog.html" style="text-decoration:none;color:inherit">Kowshik &amp; Pallavi</a></h3>
-      <p>Some stories feel timeless the moment they are remembered. Kowshik and Pallavi’s wedding unfolded in quiet gestures, lingering glances, and moments that spoke more through silence than celebration. Every moment carried a sense of calm intimacy — honest, unguarded, and deeply personal — capturing not just how the day looked, but how it felt to be there beside them.
-</p>
-      <a href="blogs/kowshik-pallavi-wedding-blog.html" class="story-read">Open Story →</a>
+      <span class="story-tag">Wedding Story</span>
+      <h3><a href="blogs/santhosh-kristina-wedding-blog.html" style="text-decoration:none;color:inherit">Santhosh &amp; Kristina</a></h3>
+      <p>Santhosh and Kristina's wedding was a meeting of two families, two cultures and one very clear sense of joy. Under tall trees and open skies, with a harbour glittering just beyond the windows, their day moved from quiet preparation to a heartfelt garden ceremony and on into an evening lit by balloons, candles and fairy lights. Every frame here holds a piece of that warmth — easy, emotional, and entirely their own.</p>
+      <a href="blogs/santhosh-kristina-wedding-blog.html" class="story-read">Open Story →</a>
     </div>
     <div class="feat-filmstrip-wrap">
       <div class="feat-filmstrip">
-        <img src="https://photos.smugmug.com/photos/i-7VNbCfV/0/X2/i-7VNbCfV.jpg" alt="Kowshik & Pallavi wedding — candid ceremony moment" loading="lazy">
-        <img src="https://photos.smugmug.com/photos/i-CVnB4pj/0/X2/i-CVnB4pj.jpg" alt="Kowshik & Pallavi wedding — candid portrait" loading="lazy">
-        <img src="https://photos.smugmug.com/photos/i-5Xph9dC/0/X2/i-5Xph9dC.jpg" alt="Kowshik & Pallavi wedding — documentary photography moment" loading="lazy">
-        <img src="https://photos.smugmug.com/photos/i-jdqThCr/0/X2/i-jdqThCr.jpg" alt="Kowshik & Pallavi wedding — candid family moment" loading="lazy">
-        <img src="https://photos.smugmug.com/photos/i-cbNgpCD/0/X2/i-cbNgpCD.jpg" alt="Kowshik & Pallavi wedding — candid celebration moment" loading="lazy">
-        <img src="https://photos.smugmug.com/photos/i-5Vt8tbw/0/X2/i-5Vt8tbw.jpg" alt="Kowshik & Pallavi wedding — candid embrace" loading="lazy">
+        <img src="https://photos.smugmug.com/photos/i-Qjs5Jds/0/X2/i-Qjs5Jds.jpg" alt="Santhosh &amp; Kristina wedding — candid ceremony moment" loading="lazy">
+        <img src="https://photos.smugmug.com/photos/i-jQqQkzQ/0/X2/i-jQqQkzQ.jpg" alt="Santhosh &amp; Kristina wedding — candid portrait" loading="lazy">
+        <img src="https://photos.smugmug.com/photos/i-HqSBVX4/0/X2/i-HqSBVX4.jpg" alt="Santhosh &amp; Kristina wedding — documentary photography moment" loading="lazy">
+        <img src="https://photos.smugmug.com/photos/i-j7JpVtD/0/X2/i-j7JpVtD.jpg" alt="Santhosh &amp; Kristina wedding — candid family moment" loading="lazy">
+        <img src="https://photos.smugmug.com/photos/i-JS9fdDp/0/X2/i-JS9fdDp.jpg" alt="Santhosh &amp; Kristina wedding — candid celebration moment" loading="lazy">
+        <img src="https://photos.smugmug.com/photos/i-8FhL55k/0/X2/i-8FhL55k.jpg" alt="Santhosh &amp; Kristina wedding — candid embrace" loading="lazy">
       </div>
     </div>
   </article>
-
   <div style="text-align:center;padding:3rem 3rem 5rem;max-width:1200px;margin:0 auto;">
     <a href="blog.html" class="more-btn">View All Wedding Stories →</a>
   </div>
